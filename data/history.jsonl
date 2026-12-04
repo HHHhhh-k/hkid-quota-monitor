@@ -5495,3 +5495,4 @@
 {"type": "quota_open", "office": "YLO", "date": "2026-12-22", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-04T15:00:27+08:00", "src": "12/04/2026 14:51:30"}
 {"type": "quota_open", "office": "YLO", "date": "2026-12-24", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-04T15:00:27+08:00", "src": "12/04/2026 14:51:30"}
 {"type": "new_date", "office": "YLO", "date": "2027-04-07", "session": "R", "from": null, "to": "g", "detected_at": "2026-12-04T15:00:27+08:00", "src": "12/04/2026 14:51:30"}
+{"type": "quota_open", "office": "RTK", "date": "2026-12-07", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-04T23:53:17+08:00", "src": "12/04/2026 23:52:42"}
