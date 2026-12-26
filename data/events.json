@@ -1,23 +1,14 @@
 {
- "generated_at": "2026-12-26T21:52:42+08:00",
+ "generated_at": "2026-12-27T02:32:02+08:00",
  "events": [
   {
    "type": "quota_gone",
-   "office": "FTO",
-   "date": "2027-01-15",
+   "office": "RKO",
+   "date": "2027-01-14",
    "session": "R",
    "from": "y",
    "to": "r",
-   "detected_at": "2026-12-26T21:52:43+08:00"
-  },
-  {
-   "type": "quota_gone",
-   "office": "RHK",
-   "date": "2027-01-30",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2026-12-26T21:52:43+08:00"
+   "detected_at": "2026-12-27T02:32:03+08:00"
   }
  ]
 }
